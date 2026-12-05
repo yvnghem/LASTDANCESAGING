@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Model Performance — Dark System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M4 20 14 10"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">DARK SYSTEM</span>
+        <span class="brand-sub">Banana Grading System</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="inspection.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+        <span>Banana Inspection</span>
+      </a>
+      <a href="history.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Inspection History</span>
+      </a>
+      <a href="dataset.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg>
+        <span>Dataset</span>
+      </a>
+      <a href="model.html" class="nav-item active">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-6"/></svg>
+        <span>Model Performance</span>
+      </a>
+      <a href="settings.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="user-card">
+      <div class="avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">Juan Dela Cruz</span>
+        <span class="user-role">Researcher</span>
+      </div>
+      <span class="user-status"></span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="page active">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Model Performance</h1>
+          <p class="page-sub">Evaluation metrics — note: targets are preliminary estimates; dataset collection is ongoing</p>
+        </div>
+      </div>
+
+      <div class="warning-chip">
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        Dataset Gathering Phase — metrics are target/progress indicators
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card plain">
+          <div class="stat-top"><span class="stat-label">MAP@0.5</span><span class="stat-target">Target 90%</span></div>
+          <p class="stat-value yellow">87.3%</p>
+          <div class="bar"><span class="yellow" style="width:87.3%"></span></div>
+          <p class="stat-foot">YOLO Detection</p>
+        </div>
+        <div class="stat-card plain">
+          <div class="stat-top"><span class="stat-label">Precision</span><span class="stat-target">Target 85%</span></div>
+          <p class="stat-value green">91.2%</p>
+          <div class="bar"><span class="green" style="width:91.2%"></span></div>
+          <p class="stat-foot">YOLO + CNN</p>
+        </div>
+        <div class="stat-card plain">
+          <div class="stat-top"><span class="stat-label">Recall</span><span class="stat-target">Target 85%</span></div>
+          <p class="stat-value green">84.7%</p>
+          <div class="bar"><span class="green" style="width:84.7%"></span></div>
+          <p class="stat-foot">YOLO Detection</p>
+        </div>
+        <div class="stat-card plain">
+          <div class="stat-top"><span class="stat-label">CNN Accuracy</span><span class="stat-target">Target 92%</span></div>
+          <p class="stat-value orange">93.5%</p>
+          <div class="bar"><span class="orange" style="width:93.5%"></span></div>
+          <p class="stat-foot">ResNet-50</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">YOLOv11-Nano Detection</h3>
+              <p class="card-sub">Banana localization performance</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="chart">
+              <div class="chart-col"><span class="chart-val yellow">87.3%</span><div class="chart-track"><div class="chart-bar yellow" style="height:72%"></div></div><span class="chart-label">mAP@0.5</span></div>
+              <div class="chart-col"><span class="chart-val green">91.2%</span><div class="chart-track"><div class="chart-bar green" style="height:85%"></div></div><span class="chart-label">Precision</span></div>
+              <div class="chart-col"><span class="chart-val green">84.7%</span><div class="chart-track"><div class="chart-bar lime" style="height:66%"></div></div><span class="chart-label">Recall</span></div>
+              <div class="chart-col"><span class="chart-val orange">87.8%</span><div class="chart-track"><div class="chart-bar orange" style="height:74%"></div></div><span class="chart-label">F1-Score</span></div>
+            </div>
+            <div class="legend">
+              <div class="legend-row"><span class="dot yellow"></span><span class="name">mAP@0.5</span><span class="legend-right"><span class="val yellow">87.3%</span><span class="target">/ 90%</span></span></div>
+              <div class="legend-row"><span class="dot green"></span><span class="name">Precision</span><span class="legend-right"><span class="val green">91.2%</span><span class="target">/ 90%</span></span></div>
+              <div class="legend-row"><span class="dot green"></span><span class="name">Recall</span><span class="legend-right"><span class="val green">84.7%</span><span class="target">/ 85%</span></span></div>
+              <div class="legend-row"><span class="dot orange"></span><span class="name">F1-Score</span><span class="legend-right"><span class="val orange">87.8%</span><span class="target">/ 87.5%</span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">ResNet-50 Classification</h3>
+              <p class="card-sub">Ripeness &amp; freshness classification</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="chart">
+              <div class="chart-col"><span class="chart-val yellow">91.5%</span><div class="chart-track"><div class="chart-bar yellow" style="height:80%"></div></div><span class="chart-label">Accuracy</span></div>
+              <div class="chart-col"><span class="chart-val green">92.1%</span><div class="chart-track"><div class="chart-bar green" style="height:84%"></div></div><span class="chart-label">Precision</span></div>
+              <div class="chart-col"><span class="chart-val green">91.8%</span><div class="chart-track"><div class="chart-bar lime" style="height:82%"></div></div><span class="chart-label">Recall</span></div>
+              <div class="chart-col"><span class="chart-val orange">91.9%</span><div class="chart-track"><div class="chart-bar orange" style="height:83%"></div></div><span class="chart-label">F1-Score</span></div>
+            </div>
+            <div class="legend">
+              <div class="legend-row"><span class="dot yellow"></span><span class="name">Accuracy</span><span class="legend-right"><span class="val yellow">93.5%</span><span class="target">/ 92%</span></span></div>
+              <div class="legend-row"><span class="dot green"></span><span class="name">Precision</span><span class="legend-right"><span class="val green">92.1%</span><span class="target">/ 90%</span></span></div>
+              <div class="legend-row"><span class="dot green"></span><span class="name">Recall</span><span class="legend-right"><span class="val green">91.8%</span><span class="target">/ 90%</span></span></div>
+              <div class="legend-row"><span class="dot orange"></span><span class="name">F1-Score</span><span class="legend-right"><span class="val orange">91.9%</span><span class="target">/ 90%</span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head"><h3 class="card-title">Per-Class Accuracy (CNN)</h3></div>
+          <div class="card-body">
+            <div class="pca-row"><div class="pca-top"><span class="pca-name">Unripe <em>n=234</em></span><span class="pca-val green">95.1%</span></div><div class="bar"><span class="green" style="width:95.1%"></span></div></div>
+            <div class="pca-row"><div class="pca-top"><span class="pca-name">Ripe <em>n=312</em></span><span class="pca-val yellow">96.8%</span></div><div class="bar"><span class="yellow" style="width:96.8%"></span></div></div>
+            <div class="pca-row"><div class="pca-top"><span class="pca-name">Overripe <em>n=178</em></span><span class="pca-val orange">91.4%</span></div><div class="bar"><span class="orange" style="width:91.4%"></span></div></div>
+            <div class="pca-row"><div class="pca-top"><span class="pca-name">Spoiled <em>n=89</em></span><span class="pca-val red">87.6%</span></div><div class="bar"><span class="red" style="width:87.6%"></span></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3 class="card-title">Training Notes</h3></div>
+          <div class="card-body">
+            <div class="note-row"><div><p class="note-label">Training Split</p><p class="note-sub">Train / Val / Test</p></div><span class="note-val">70 / 20 / 10</span></div>
+            <div class="note-row"><div><p class="note-label">Input Size</p><p class="note-sub">YOLO standard</p></div><span class="note-val">640×640</span></div>
+            <div class="note-row"><div><p class="note-label">Epochs</p><p class="note-sub">Early stop, patience 20</p></div><span class="note-val">150</span></div>
+            <div class="note-row"><div><p class="note-label">Batch Size</p><p class="note-sub">GPU: NVIDIA T4</p></div><span class="note-val">16</span></div>
+            <div class="note-row"><div><p class="note-label">Augmentation</p><p class="note-sub">YOLOv11 defaults</p></div><span class="note-val accent">Mosaic, Flip, HSV</span></div>
+            <div class="note-row"><div><p class="note-label">CNN Backbone</p><p class="note-sub">ImageNet pretrained</p></div><span class="note-val accent">ResNet-50</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<button class="help-btn">?</button>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dataset — Dark System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M4 20 14 10"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">DARK SYSTEM</span>
+        <span class="brand-sub">Banana Grading System</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="inspection.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+        <span>Banana Inspection</span>
+      </a>
+      <a href="history.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Inspection History</span>
+      </a>
+      <a href="dataset.html" class="nav-item active">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg>
+        <span>Dataset</span>
+      </a>
+      <a href="model.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-6"/></svg>
+        <span>Model Performance</span>
+      </a>
+      <a href="settings.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="user-card">
+      <div class="avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">Juan Dela Cruz</span>
+        <span class="user-role">Researcher</span>
+      </div>
+      <span class="user-status"></span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="page active">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Dataset</h1>
+          <p class="page-sub">Lakatan banana image dataset — active collection and annotation phase</p>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card plain"><span class="stat-label">Total Images</span><p class="stat-value yellow">813</p></div>
+        <div class="stat-card plain"><span class="stat-label">Annotated</span><p class="stat-value green">691</p></div>
+        <div class="stat-card plain"><span class="stat-label">Pending</span><p class="stat-value orange">122</p></div>
+        <div class="stat-card plain"><span class="stat-label">Target</span><p class="stat-value muted">1,600</p></div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head"><h3 class="card-title">Class Distribution</h3></div>
+          <div class="card-body">
+            <div class="dist-row">
+              <div class="dist-top"><span>Unripe</span><span class="dist-count">234 / 400</span></div>
+              <div class="bar"><span class="green" style="width:59%"></span></div>
+              <p class="dist-pct">59% of target</p>
+            </div>
+            <div class="dist-row">
+              <div class="dist-top"><span>Ripe</span><span class="dist-count">312 / 400</span></div>
+              <div class="bar"><span class="yellow" style="width:78%"></span></div>
+              <p class="dist-pct">78% of target</p>
+            </div>
+            <div class="dist-row">
+              <div class="dist-top"><span>Overripe</span><span class="dist-count">178 / 400</span></div>
+              <div class="bar"><span class="orange" style="width:45%"></span></div>
+              <p class="dist-pct">45% of target</p>
+            </div>
+            <div class="dist-row">
+              <div class="dist-top"><span>Spoiled</span><span class="dist-count">89 / 400</span></div>
+              <div class="bar"><span class="red" style="width:22%"></span></div>
+              <p class="dist-pct">22% of target</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3 class="card-title">Collection Status</h3></div>
+          <div class="card-body">
+            <div class="phase">
+              <div class="phase-left"><span class="dot green"></span><span class="phase-name">Phase 1 — Initial Collection</span></div>
+              <span class="badge-status completed">Completed</span>
+            </div>
+            <div class="phase">
+              <div class="phase-left"><span class="dot yellow"></span><span class="phase-name">Phase 2 — Annotation (CVAT)</span></div>
+              <span class="badge-status progress">In Progress</span>
+            </div>
+            <div class="phase">
+              <div class="phase-left"><span class="dot gray"></span><span class="phase-name muted">Phase 3 — Augmentation</span></div>
+              <span class="badge-status pending">Pending</span>
+            </div>
+            <div class="phase">
+              <div class="phase-left"><span class="dot gray"></span><span class="phase-name muted">Phase 4 — Model Training</span></div>
+              <span class="badge-status pending">Pending</span>
+            </div>
+            <div class="goal-box">
+              <p class="goal-title">Dataset Goal</p>
+              <p class="goal-text">400 images per class × 4 classes = 1,600 total images for balanced training across all ripeness states.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<button class="help-btn">?</button>
+
+<script src="script.js"></script>
+</body>
+</html>

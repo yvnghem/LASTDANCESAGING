@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Banana Inspection — Dark System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M4 20 14 10"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">DARK SYSTEM</span>
+        <span class="brand-sub">Banana Grading System</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="inspection.html" class="nav-item active">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+        <span>Banana Inspection</span>
+      </a>
+      <a href="history.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Inspection History</span>
+      </a>
+      <a href="dataset.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg>
+        <span>Dataset</span>
+      </a>
+      <a href="model.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-6"/></svg>
+        <span>Model Performance</span>
+      </a>
+      <a href="settings.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="user-card">
+      <div class="avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">Juan Dela Cruz</span>
+        <span class="user-role">Researcher</span>
+      </div>
+      <span class="user-status"></span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="page active">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Banana Inspection</h1>
+          <p class="page-sub">Upload a banana image for automated detection and classification</p>
+        </div>
+      </div>
+
+      <div class="inspection-layout">
+        <div class="inspection-main">
+          <div class="dropzone">
+            <div class="dropzone-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v13"/></svg>
+            </div>
+            <h3>Upload Banana Image</h3>
+            <p>Drag &amp; drop or click to browse. Supports JPG, PNG, WEBP. Best results with clear, well-lit photos of Lakatan bananas.</p>
+            <div class="chips">
+              <span class="chip">JPG</span><span class="chip">PNG</span><span class="chip">WEBP</span>
+            </div>
+          </div>
+
+          <div class="analyze-row">
+            <button class="btn-primary btn-analyze">Analyze Image</button>
+            <button class="btn-icon" title="Reset">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="inspection-side">
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Detection Pipeline</h3></div>
+            <div class="card-body">
+              <div class="pipeline-step"><span class="step-num">01</span><div><p class="step-title">Image Upload</p><p class="step-desc">JPG / PNG input</p></div></div>
+              <div class="pipeline-step"><span class="step-num">02</span><div><p class="step-title">YOLO Detection</p><p class="step-desc">Banana localization</p></div></div>
+              <div class="pipeline-step"><span class="step-num">03</span><div><p class="step-title">CNN Classification</p><p class="step-desc">Ripeness + Freshness</p></div></div>
+              <div class="pipeline-step"><span class="step-num">04</span><div><p class="step-title">Report Generation</p><p class="step-desc">Quality scoring</p></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Classification Labels</h3></div>
+            <div class="card-body">
+              <div class="label-group">
+                <p class="label-group-title">Ripeness</p>
+                <div class="label-list">
+                  <span class="badge unripe">Unripe</span>
+                  <span class="badge ripe">Ripe</span>
+                  <span class="badge overripe">Overripe</span>
+                </div>
+              </div>
+              <div class="label-group">
+                <p class="label-group-title">Freshness</p>
+                <div class="label-list">
+                  <span class="badge fresh">Fresh</span>
+                  <span class="badge acceptable">Acceptable</span>
+                  <span class="badge spoiled">Spoiled</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <p class="tip-title">Tip</p>
+            <p class="tip-text">Use well-lit, close-up images of Lakatan banana bunches for best detection accuracy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<button class="help-btn">?</button>
+
+<script src="script.js"></script>
+</body>
+</html>

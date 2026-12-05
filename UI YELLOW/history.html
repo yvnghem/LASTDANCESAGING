@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inspection History — Dark System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M4 20 14 10"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">DARK SYSTEM</span>
+        <span class="brand-sub">Banana Grading System</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="inspection.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+        <span>Banana Inspection</span>
+      </a>
+      <a href="history.html" class="nav-item active">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Inspection History</span>
+      </a>
+      <a href="dataset.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg>
+        <span>Dataset</span>
+      </a>
+      <a href="model.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-6"/></svg>
+        <span>Model Performance</span>
+      </a>
+      <a href="settings.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="user-card">
+      <div class="avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">Juan Dela Cruz</span>
+        <span class="user-role">Researcher</span>
+      </div>
+      <span class="user-status"></span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="page active">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Inspection History</h1>
+          <p class="page-sub">All past banana inspection records</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head card-head--bordered">
+          <h3 class="card-title">8 Records</h3>
+          <div class="head-actions">
+            <input class="search-input" type="text" placeholder="Search inspections..." />
+            <button class="btn-ghost">Export CSV</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr><th>ID</th><th>Date &amp; Time</th><th>Bananas</th><th>Ripeness</th><th>Freshness</th><th>Result</th><th>Score</th><th></th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="id-cell">INS-0042</td><td class="date-cell">Sep 21, 2026 14:32</td><td>6</td>
+                <td><span class="badge ripe">Ripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                <td><span class="result pass">Pass</span></td>
+                <td><div class="score"><div class="score-bar"><span class="green" style="width:94%"></span></div><span class="score-val">94%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0041</td><td class="date-cell">Sep 21, 2026 11:08</td><td>4</td>
+                <td><span class="badge ripe">Ripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                <td><span class="result pass">Pass</span></td>
+                <td><div class="score"><div class="score-bar"><span class="green" style="width:91%"></span></div><span class="score-val">91%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0040</td><td class="date-cell">Sep 20, 2026 16:45</td><td>8</td>
+                <td><span class="badge overripe">Overripe</span></td><td><span class="badge acceptable">Acceptable</span></td>
+                <td><span class="result caution">Caution</span></td>
+                <td><div class="score"><div class="score-bar"><span class="orange" style="width:63%"></span></div><span class="score-val">63%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0039</td><td class="date-cell">Sep 20, 2026 10:20</td><td>5</td>
+                <td><span class="badge unripe">Unripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                <td><span class="result caution">Caution</span></td>
+                <td><div class="score"><div class="score-bar"><span class="orange" style="width:72%"></span></div><span class="score-val">72%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0038</td><td class="date-cell">Sep 19, 2026 15:55</td><td>7</td>
+                <td><span class="badge spoiled">Spoiled</span></td><td><span class="badge spoiled">Spoiled</span></td>
+                <td><span class="result fail">Fail</span></td>
+                <td><div class="score"><div class="score-bar"><span class="red" style="width:18%"></span></div><span class="score-val">18%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0037</td><td class="date-cell">Sep 18, 2026 13:10</td><td>3</td>
+                <td><span class="badge ripe">Ripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                <td><span class="result pass">Pass</span></td>
+                <td><div class="score"><div class="score-bar"><span class="green" style="width:95%"></span></div><span class="score-val">95%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0036</td><td class="date-cell">Sep 18, 2026 09:30</td><td>6</td>
+                <td><span class="badge ripe">Ripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                <td><span class="result pass">Pass</span></td>
+                <td><div class="score"><div class="score-bar"><span class="green" style="width:89%"></span></div><span class="score-val">89%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+              <tr>
+                <td class="id-cell">INS-0035</td><td class="date-cell">Sep 17, 2026 16:20</td><td>4</td>
+                <td><span class="badge unripe">Unripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                <td><span class="result caution">Caution</span></td>
+                <td><div class="score"><div class="score-bar"><span class="orange" style="width:65%"></span></div><span class="score-val">65%</span></div></td>
+                <td><button class="btn-view">View</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<button class="help-btn">?</button>
+
+<script src="script.js"></script>
+</body>
+</html>

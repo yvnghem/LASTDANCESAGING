@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard — Dark System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M4 20 14 10"/></svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">DARK SYSTEM</span>
+        <span class="brand-sub">Banana Grading System</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item active">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Dashboard</span>
+      </a>
+      <a href="inspection.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+        <span>Banana Inspection</span>
+      </a>
+      <a href="history.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Inspection History</span>
+      </a>
+      <a href="dataset.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/></svg>
+        <span>Dataset</span>
+      </a>
+      <a href="model.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-6"/></svg>
+        <span>Model Performance</span>
+      </a>
+      <a href="settings.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="user-card">
+      <div class="avatar">JD</div>
+      <div class="user-info">
+        <span class="user-name">Juan Dela Cruz</span>
+        <span class="user-role">Researcher</span>
+      </div>
+      <span class="user-status"></span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="page active">
+      <div class="page-header banner">
+        <div>
+          <h1 class="page-title">Banana Quality Dashboard</h1>
+          <p class="page-sub">Automated Lakatan banana grading powered by YOLOv11-Nano + ResNet-50 CNN</p>
+        </div>
+        <button class="btn-primary" data-href="inspection.html">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/></svg>
+          Start New Inspection
+        </button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-top">
+            <span class="stat-label">Total Inspections</span>
+            <span class="stat-icon yellow"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          </div>
+          <p class="stat-value">2</p>
+          <p class="stat-change"><span class="arrow">↗</span> +12% <span class="vs">vs last week</span></p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top">
+            <span class="stat-label">Fresh Bananas</span>
+            <span class="stat-icon green"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span>
+          </div>
+          <p class="stat-value">186</p>
+          <p class="stat-change"><span class="arrow">↗</span> +12% <span class="vs">vs last week</span></p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top">
+            <span class="stat-label">Ripe Bananas</span>
+            <span class="stat-icon yellow"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          </div>
+          <p class="stat-value">143</p>
+          <p class="stat-change"><span class="arrow">↗</span> +12% <span class="vs">vs last week</span></p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top">
+            <span class="stat-label">Spoiled / Overripe</span>
+            <span class="stat-icon red"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg></span>
+          </div>
+          <p class="stat-value">31</p>
+          <p class="stat-change"><span class="arrow">↗</span> +12% <span class="vs">vs last week</span></p>
+        </div>
+      </div>
+
+      <div class="dashboard-body">
+        <div class="card">
+          <div class="card-head card-head--bordered">
+            <h3 class="card-title">Recent Inspections</h3>
+            <button class="btn-view">View All</button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th>ID</th><th>Date &amp; Time</th><th>Bananas</th><th>Ripeness</th><th>Freshness</th><th>Result</th><th>Score</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="id-cell">INS-0042</td><td class="date-cell">Sep 21, 2026 14:32</td><td>6</td>
+                  <td><span class="badge ripe">Ripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                  <td><span class="result pass">Pass</span></td>
+                  <td><div class="score"><div class="score-bar"><span class="green" style="width:94%"></span></div><span class="score-val">94%</span></div></td>
+                </tr>
+                <tr>
+                  <td class="id-cell">INS-0041</td><td class="date-cell">Sep 21, 2026 11:08</td><td>4</td>
+                  <td><span class="badge ripe">Ripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                  <td><span class="result pass">Pass</span></td>
+                  <td><div class="score"><div class="score-bar"><span class="green" style="width:91%"></span></div><span class="score-val">91%</span></div></td>
+                </tr>
+                <tr>
+                  <td class="id-cell">INS-0040</td><td class="date-cell">Sep 20, 2026 16:45</td><td>8</td>
+                  <td><span class="badge overripe">Overripe</span></td><td><span class="badge acceptable">Acceptable</span></td>
+                  <td><span class="result caution">Caution</span></td>
+                  <td><div class="score"><div class="score-bar"><span class="orange" style="width:63%"></span></div><span class="score-val">63%</span></div></td>
+                </tr>
+                <tr>
+                  <td class="id-cell">INS-0039</td><td class="date-cell">Sep 20, 2026 10:20</td><td>5</td>
+                  <td><span class="badge unripe">Unripe</span></td><td><span class="badge fresh">Fresh</span></td>
+                  <td><span class="result caution">Caution</span></td>
+                  <td><div class="score"><div class="score-bar"><span class="orange" style="width:72%"></span></div><span class="score-val">72%</span></div></td>
+                </tr>
+                <tr>
+                  <td class="id-cell">INS-0038</td><td class="date-cell">Sep 19, 2026 15:55</td><td>7</td>
+                  <td><span class="badge spoiled">Spoiled</span></td><td><span class="badge spoiled">Spoiled</span></td>
+                  <td><span class="result fail">Fail</span></td>
+                  <td><div class="score"><div class="score-bar"><span class="red" style="width:18%"></span></div><span class="score-val">18%</span></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="dash-side">
+          <div class="card">
+            <div class="card-head">
+              <h3 class="card-title with-icon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+                Model Status
+              </h3>
+            </div>
+            <div class="card-body">
+              <div class="status-item">
+                <span class="dot yellow"></span>
+                <div class="status-info"><p class="status-name">YOLOv11-Nano</p><p class="status-desc">Detection</p></div>
+                <span class="badge-online">Online</span>
+              </div>
+              <div class="status-item">
+                <span class="dot green"></span>
+                <div class="status-info"><p class="status-name">ResNet-50 CNN</p><p class="status-desc">Classification</p></div>
+                <span class="badge-online">Online</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head"><h3 class="card-title">Model Metrics</h3></div>
+            <div class="card-body">
+              <div class="metric-row">
+                <div class="metric-top"><span>mAP@0.5 (YOLO)</span><span class="metric-val yellow">87.3%</span></div>
+                <div class="bar"><span class="yellow" style="width:87.3%"></span></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-top"><span>Precision</span><span class="metric-val green">91.2%</span></div>
+                <div class="bar"><span class="green" style="width:91.2%"></span></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-top"><span>Recall</span><span class="metric-val green">84.7%</span></div>
+                <div class="bar"><span class="green" style="width:84.7%"></span></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-top"><span>F1-Score</span><span class="metric-val orange">87.8%</span></div>
+                <div class="bar"><span class="orange" style="width:87.8%"></span></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-top"><span>Accuracy (CNN)</span><span class="metric-val yellow">93.5%</span></div>
+                <div class="bar"><span class="yellow" style="width:93.5%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<button class="help-btn">?</button>
+
+<script src="script.js"></script>
+</body>
+</html>
